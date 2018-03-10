@@ -1,8 +1,13 @@
 Name - Aravind Sheri, Class_ID - 36, Project Team - 10-2
 
+Technical Partner Details: Name - Sharath Koppu, Class_ID - 13, Team - 10-2
+Wiki Link - https://github.com/sharathk91/ASE-ICP-Spring-2018/wiki/ICP-%238:-Node-JS-Client-Server
+
 Problem Statement:
 1. Use your project's specific web service and display relevant results.
 2. REST calling should be on the server side and parse the data to the front end.
+
+Source Code Link - https://github.com/sheriaravind/ASE_CP-8/tree/master/Source
 
 Steps involved in creating the Application:
 1. Created a project in webstorm and created a API key of UserCountry to get the location and the language of a tourist so 
